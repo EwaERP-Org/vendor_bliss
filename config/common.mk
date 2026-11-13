@@ -1,3 +1,7 @@
+# Modified by EWA ERP, 2026-10:
+#  - EWA Desktop OS: do not ship the BlissOS boot animation
+#  - Rename the system to EWA OS
+
 # Allow vendor/extra to override any property by setting it first
 $(call inherit-product-if-exists, vendor/extra/product.mk)
 
