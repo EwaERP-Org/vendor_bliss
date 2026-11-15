@@ -1,3 +1,6 @@
+# Modified by EWA ERP, 2026-11: no bash, nano and rsync (GNU GPL version 3; EWA OS has no components
+# under version 3 of the GPL or LGPL)
+
 # World APN list
 PRODUCT_PACKAGES += \
     apns-conf.xml
@@ -44,14 +47,12 @@ PRODUCT_DEXPREOPT_SPEED_APPS += \
 PRODUCT_PACKAGES += \
     7z \
     awk \
-    bash \
     bzip2 \
     curl \
     getcap \
     htop \
     lib7z \
     libsepol \
-    nano \
     pigz \
     setcap \
     unrar \
@@ -84,10 +85,6 @@ PRODUCT_PACKAGES += \
     sshd_config \
     ssh-keygen \
     start-ssh
-
-# rsync
-PRODUCT_PACKAGES += \
-    rsync
 
 # These packages are excluded from user builds
 PRODUCT_PACKAGES_DEBUG += \
